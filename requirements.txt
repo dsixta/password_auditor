@@ -1,0 +1,4 @@
+# Password Auditor — Requirements
+# No third-party packages required.
+# Uses only Python standard library modules.
+# Python 3.8+ recommended.
