@@ -397,7 +397,8 @@ def print_batch_summary(results: list):
     print(f"  {'-'*5} {'-'*8} {'-'*14} {'-'*8} --------")
 
     for i, r in enumerate(results, 1):
-        pw_masked = r["password"][:3] + "*" * (len(r["password"]) - 3)
+        visible   = min(3, len(r["password"]))
+        pw_masked = r["password"][:visible] + "*" * (len(r["password"]) - visible)
         print(f"  {i:<5} {r['score']:<8} {r['rating_icon']} {r['rating']:<12} {r['length']:<8} {pw_masked}")
 
     # Stats
